@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# CDK
+cdk.out/
+node_modules/
+
+# Data files
+*.parquet
+*.csv
+
+# Blog (internal)
+blog/
+
+# Generated diagrams (regenerate with diagram script)
+generated-diagrams/
+
+# Kiro specs (internal)
+.kiro/
+
+# OS
+.DS_Store
+
+# Temporary
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+.gitkeep
+
