@@ -15,7 +15,7 @@ This solution bridges the gap by:
 
 ## Architecture
 
-![Architecture](generated-diagrams/smus-cost-reporting-architecture.png)
+![Architecture](smus-cost-reporting-architecture.png)
 
 ## Prerequisites
 
