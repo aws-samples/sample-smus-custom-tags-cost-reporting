@@ -1,0 +1,72 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "CustomTagsAllServices",
+      "Effect": "Allow",
+      "Action": [
+        "cloudformation:CreateStack",
+        "cloudformation:UpdateStack",
+        "cloudformation:DeleteStack",
+        "cloudformation:TagResource",
+        "codecommit:CreateRepository",
+        "codecommit:TagResource",
+        "codecommit:UntagResource",
+        "iam:TagRole",
+        "iam:UntagRole",
+        "glue:TagResource",
+        "glue:UntagResource",
+        "athena:CreateWorkGroup",
+        "athena:TagResource",
+        "athena:UntagResource",
+        "lambda:TagResource",
+        "lambda:UntagResource",
+        "redshift-serverless:CreateNamespace",
+        "redshift-serverless:CreateWorkgroup",
+        "redshift-serverless:TagResource",
+        "redshift-serverless:UntagResource",
+        "ec2:CreateTags",
+        "ec2:DeleteTags",
+        "logs:CreateLogGroup",
+        "logs:TagResource",
+        "logs:UntagResource",
+        "secretsmanager:TagResource",
+        "secretsmanager:UntagResource",
+        "emr-serverless:CreateApplication",
+        "emr-serverless:TagResource",
+        "emr-serverless:UntagResource",
+        "elasticmapreduce:AddTags",
+        "elasticmapreduce:RemoveTags",
+        "neptune-graph:TagResource",
+        "neptune-graph:UntagResource",
+        "scheduler:CreateScheduleGroup",
+        "scheduler:TagResource",
+        "scheduler:UntagResource",
+        "quicksight:TagResource",
+        "quicksight:UntagResource",
+        "bedrock:TagResource",
+        "bedrock:UntagResource",
+        "sagemaker:AddTags",
+        "sagemaker:DeleteTags",
+        "airflow:TagResource",
+        "airflow:UntagResource"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "aws:ResourceAccount": "${aws:PrincipalAccount}"
+        },
+        "ForAnyValue:StringLike": {
+          "aws:TagKeys": [
+            "AmazonDataZone*",
+            "CostCenter",
+            "Team",
+            "Environment",
+            "BusinessUnit",
+            "Owner"
+          ]
+        }
+      }
+    }
+  ]
+}

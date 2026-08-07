@@ -1,0 +1,15 @@
+[
+  {
+    "Principal": "arn:aws:quicksight:<region>:<AccountID>:user/default/<QuickSightUserEmailID>",
+    "Actions": [
+      "quicksight:DescribeDashboard",
+      "quicksight:ListDashboardVersions",
+      "quicksight:QueryDashboard",
+      "quicksight:UpdateDashboard",
+      "quicksight:DeleteDashboard",
+      "quicksight:UpdateDashboardPermissions",
+      "quicksight:DescribeDashboardPermissions",
+      "quicksight:UpdateDashboardPublishedVersion"
+    ]
+  }
+]
